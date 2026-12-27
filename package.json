@@ -15,12 +15,12 @@
 		"xpi": "sh tools/build-xpi.sh"
 	},
 	"dependencies": {
-		"ws": "^8.18.3"
+		"ws": "^8.23.4"
 	},
 	"devDependencies": {
 		"@types/firefox-webext-browser": "143.0.1",
 		"@types/node": "^24.0.0",
 		"@types/ws": "^8.18.1",
-		"typescript": "7.0.2"
+		"typescript": "7.1.2"
 	}
 }
